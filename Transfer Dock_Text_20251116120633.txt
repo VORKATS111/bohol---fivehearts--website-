@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations | Bohol FiveHearts Travel and Tours</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body">
+
+<header class="sticky top-0 bg-white shadow-md p-4 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <div class="font-heading text-2xl font-extrabold">Bohol FiveHearts</div>
+    <nav class="hidden md:flex space-x-8">
+      <a href="index.html" class="hover:text-orange-600">Home</a>
+      <a href="destinations.html" class="hover:text-orange-600 font-bold">Destinations</a>
+      <a href="about.html" class="hover:text-orange-600">About</a>
+      <a href="contact.html" class="hover:text-orange-600">Contact</a>
+    </nav>
+    <button id="menu-toggle" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 py-16">
+  <h1 class="font-heading text-4xl font-extrabold mb-12 text-center">Explore Bohol's Best Destinations</h1>
+  
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <!-- Chocolate Hills -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1583009832690-7c51c7c2ab3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Chocolate Hills" class="w-full h-56 object-cover">
+      <div class="p-4">
+        <h3 class="font-heading text-xl font-semibold mb-2">Chocolate Hills</h3>
+        <p class="text-gray-600">The iconic limestone hills of Bohol, perfect for sightseeing and photography.</p>
+      </div>
+    </div>
+    <!-- Tarsier Sanctuary -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1613977250565-42d19f308e1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Tarsier Sanctuary" class="w-full h-56 object-cover">
+      <div class="p-4">
+        <h3 class="font-heading text-xl font-semibold mb-2">Tarsier Sanctuary</h3>
+        <p class="text-gray-600">Meet the world’s smallest primates in their natural habitat.</p>
+      </div>
+    </div>
+    <!-- Alona Beach -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1608227868871-2dc03be0eb6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Alona Beach" class="w-full h-56 object-cover">
+      <div class="p-4">
+        <h3 class="font-heading text-xl font-semibold mb-2">Alona Beach</h3>
+        <p class="text-gray-600">White sand beach ideal for swimming, snorkeling, and relaxing.</p>
+      </div>
+    </div>
+    <!-- Loboc River Cruise -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1564623219565-57e7c5fbd7d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Loboc River Cruise" class="w-full h-56 object-cover">
+      <div class="p-4">
+        <h3 class="font-heading text-xl font-semibold mb-2">Loboc River Cruise</h3>
+        <p class="text-gray-600">Enjoy a scenic river cruise with floating buffet meals.</p>
+      </div>
+    </div>
+    <!-- Hinagdanan Cave -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1610033037244-85c0d8fca07f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Hinagdanan Cave" class="w-full h-56 object-cover">
+      <div class="p-4">
+        <h3 class="font-heading text-xl font-semibold mb-2">Hinagdanan Cave</h3>
+        <p class="text-gray-600">Explore a beautiful underground cave with a natural pool.</p>
+      </div>
+    </div>
+    <!-- Bohol Bee Farm -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1587892122433-27d6842a4d2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Bohol Bee Farm" class="w-full h-56 object-cover">
+      <div class="p-4">
+        <h3 class="font-heading text-xl font-semibold mb-2">Bohol Bee Farm</h3>
+        <p class="text-gray-600">Organic farm experience with local honey and fresh produce.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-12">
+    <a href="contact.html" class="bg-orange-600 hover:bg-orange-700 text-white px-10 py-4 rounded-full font-bold transition">Book a Tour</a>
+  </div>
+</main>
+
+<footer class="bg-gray-800 text-white p-6 text-center">
+  &copy; 2025 Bohol FiveHearts Travel and Tours. All Rights Reserved.
+</footer>
+
+<script src="js/script.js"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

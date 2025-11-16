@@ -1,0 +1,42 @@
+# Bohol FiveHearts Travel and Tours
+
+Welcome to the **Bohol FiveHearts Travel and Tours** official website! This website showcases our travel packages, featured destinations, and allows customers to book their tours online.
+
+---
+
+## 🌴 About
+
+**Bohol FiveHearts Travel and Tours** offers exciting and budget-friendly travel experiences in Bohol, Philippines. Our most popular offerings include:
+
+- 3-Day Tour Package
+- Loboc River Cruise
+- Chocolate Hills ATV Adventure
+- Dolphin Watching
+- Bohol Countryside Tour
+- Bike Zipline Experience
+- Hinagdanan Cave Visit
+
+---
+
+## 💻 Features
+
+- Fully responsive design (mobile, tablet, desktop) using **Tailwind CSS**.
+- Dynamic booking form with modal popup.
+- Real-time booking list displayed using **Firebase Firestore**.
+- Online images for all destinations (no need to upload images manually).
+- Smooth animations and hover effects for package cards.
+- Easy navigation with mobile-friendly menu.
+- Contact section with WhatsApp/Viber and email details.
+
+---
+
+## 🗂 Folder Structure
+
+```text
+bohol-fivehearts-website/
+├── index.html            # Main homepage
+├── css/
+│   └── style.css         # Optional custom styles (if any)
+├── js/
+│   └── script.js         # Optional JavaScript (for modal or Firebase)
+└── README.md             # Project description (this file)

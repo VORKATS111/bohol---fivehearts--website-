@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Bohol FiveHearts Travel and Tours</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body">
+
+<header class="sticky top-0 bg-white shadow-md p-4 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <div class="font-heading text-2xl font-extrabold">Bohol FiveHearts</div>
+    <nav class="hidden md:flex space-x-8">
+      <a href="index.html" class="hover:text-orange-600">Home</a>
+      <a href="destinations.html" class="hover:text-orange-600">Destinations</a>
+      <a href="about.html" class="hover:text-orange-600">About</a>
+      <a href="contact.html" class="hover:text-orange-600 font-bold">Contact</a>
+    </nav>
+    <button id="menu-toggle" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 py-16 text-center">
+  <h1 class="font-heading text-4xl font-extrabold mb-6">Contact Us</h1>
+  <p class="text-lg mb-12">Reach out to us for inquiries, bookings, or custom tour packages!</p>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+    <div>
+      <i class="fab fa-whatsapp text-4xl text-green-500 mb-3"></i>
+      <h3 class="font-heading text-2xl font-bold mb-2">Whatsapp / Viber</h3>
+      <p class="text-lg">09235467789 / 09345677547</p>
+    </div>
+    <div>
+      <i class="fas fa-envelope text-4xl text-red-500 mb-3"></i>
+      <h3 class="font-heading text-2xl font-bold mb-2">Email</h3>
+      <p class="text-lg">boholfivehearts@gmail.com</p>
+    </div>
+  </div>
+
+  <form class="mt-12 max-w-xl mx-auto space-y-4">
+    <input type="text" placeholder="Full Name" class="w-full p-3 border border-gray-300 rounded-lg">
+    <input type="email" placeholder="Email" class="w-full p-3 border border-gray-300 rounded-lg">
+    <input type="tel" placeholder="Contact Number" class="w-full p-3 border border-gray-300 rounded-lg">
+    <textarea placeholder="Message" class="w-full p-3 border border-gray-300 rounded-lg"></textarea>
+    <button class="w-full bg-orange-600 hover:bg-orange-700 text-white p-3 rounded-lg font-bold transition">Send Message</button>
+  </form>
+</main>
+
+<footer class="bg-gray-800 text-white p-6 text-center">
+  &copy; 2025 Bohol FiveHearts Travel and Tours. All Rights Reserved.
+</footer>
+
+<script src="js/script.js"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

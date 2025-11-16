@@ -1,0 +1,24 @@
+:root {
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+.font-heading { font-family: var(--font-heading); }
+.font-body { font-family: var(--font-body); }
+
+body { margin: 0; font-family: var(--font-body); }
+.hero-section {
+  position: relative;
+  height: 90vh;
+  background-image: url('https://images.unsplash.com/photo-1583009832690-7c51c7c2ab3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+}
